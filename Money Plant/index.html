@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Money Plant / मनी प्लांट - Complete Guide</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --accent-color: #2bb673;
+      --background-color: #e9f9f1;
+      --text-color: #28343b;
+      --heading-color: #106b43;
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Slider */
+    .slider {
+      width: 90%;
+      max-width: 760px;
+      height: 420px;
+      position: relative;
+      margin: 22px auto;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 0 18px rgba(0,0,0,0.25);
+      background: #fff;
+    }
+
+    .slides {
+      width: 400%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide { width: 25%; flex-shrink: 0; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+
+    input[type="radio"] { display: none; }
+
+    .navigation-manual {
+      position: absolute; bottom: 18px; width: 100%;
+      display: flex; justify-content: center; gap: 10px; z-index: 10;
+    }
+
+    .manual-btn {
+      width: 12px; height: 12px;
+      border: 2px solid #fff; border-radius: 50%;
+      cursor: pointer; transition: background 0.3s ease;
+      background: rgba(255,255,255,0.4);
+    }
+    .manual-btn:hover { background: #fff; }
+
+    #radio1:checked ~ .slides { transform: translateX(0); }
+    #radio2:checked ~ .slides { transform: translateX(-25%); }
+    #radio3:checked ~ .slides { transform: translateX(-50%); }
+    #radio4:checked ~ .slides { transform: translateX(-75%); }
+
+    #radio1:checked ~ .navigation-manual .manual-btn:nth-child(1),
+    #radio2:checked ~ .navigation-manual .manual-btn:nth-child(2),
+    #radio3:checked ~ .navigation-manual .manual-btn:nth-child(3),
+    #radio4:checked ~ .navigation-manual .manual-btn:nth-child(4) {
+      background: #fff;
+    }
+
+    h1, h2 {
+      font-family: 'Merriweather', serif;
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    header {
+      background: linear-gradient(90deg, #19c37d 0%, #2bb673 100%);
+      color: white;
+      padding: 2.2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+
+    header h1 { font-size: 2.4rem; margin-bottom: 0.35rem; }
+    header p { font-weight: 600; letter-spacing: 0.03em; }
+
+    main { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+
+    section {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 16px rgba(43, 182, 115, 0.18);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.4rem;
+      transition: transform 0.5s ease, opacity 0.6s ease;
+      opacity: 0; transform: translateY(20px);
+    }
+    section.slide-in-left { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      border-bottom: 3px solid var(--accent-color);
+      padding-bottom: 0.35rem; margin-bottom: 1.2rem;
+    }
+
+    dl { margin: 0; }
+    dt { font-weight: 700; color: #0d5a38; }
+    dd { margin-bottom: 0.75rem; }
+
+    ul { list-style-type: disc; margin-left: 1.5rem; }
+
+    .tips {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .tip-card {
+      background: #f7fffb;
+      border: 1px solid #d9f4e7;
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .gallery img {
+      width: 100%; height: 260px; object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(15, 150, 90, 0.25);
+      transition: transform 0.25s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Money Plant (Pothos) | मनी प्लांट मार्गदर्शक</h1>
+    <p>Easy houseplant • Air-purifier • Fast grower • Vining beauty</p>
+
+    <div class="slider">
+      <input type="radio" name="radio-btn" id="radio1" checked>
+      <input type="radio" name="radio-btn" id="radio2">
+      <input type="radio" name="radio-btn" id="radio3">
+      <input type="radio" name="radio-btn" id="radio4">
+
+      <div class="slides">
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/10/04/67/1004675e8c5c17f2d9826bc84b97bf18.jpg" alt="Money Plant (Epipremnum aureum) close-up">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/dc/5c/34/dc5c343c64dd7bcab2cd130a57a1d811.jpg" alt="Money Plant as indoor vine">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/12/60/a4/1260a4f66cb620fe5afcf31dd504e065.jpg" alt="Variegated pothos leaves">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/91/50/b7/9150b7f1178708183534bbbb0a5f4440.jpg" alt="Hanging basket of pothos">
+        </div>
+      </div>
+
+      <div class="navigation-manual">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">About Money Plant</h2>
+      <dl>
+        <dt>Scientific Name:</dt>
+        <dd><em>Epipremnum aureum</em> (syn. <em>Scindapsus aureus</em>), commonly called Pothos</dd>
+
+        <dt>Type:</dt>
+        <dd>Evergreen, vining houseplant (aroid family: Araceae)</dd>
+
+        <dt>Growth Habit:</dt>
+        <dd>Trailing or climbing with aerial roots; can reach several meters indoors with support</dd>
+
+        <dt>Native Region:</dt>
+        <dd>Mo'orea (French Polynesia); now grown worldwide as an indoor plant</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Introduction / परिचय</h2>
+      <p>
+        Money Plant, also known as Pothos, is one of the easiest and most forgiving indoor plants. Its heart-shaped green leaves (often variegated with yellow or white) and fast vining habit make it perfect for hanging baskets, shelves, and window corners.
+      </p>
+      <hr>
+      <p>
+        मनी प्लांट (पोथोस) ही घरात सहज वाढणारी व कमी काळजीत टिकणारी वेलवर्गीय वनस्पती आहे.
+        हृदयाकृती हिरवी/छटादार पाने व जलद वाढ यामुळे ही झाडे हँगिंग बास्केट, खिडकीजवळ
+        किंवा शेल्फवर सजावटीसाठी उत्तम मानली जातात.
+      </p>
+    </section>
+
+    <section>
+      <h2>Botanical Characteristics / वनस्पतीशास्त्रीय वैशिष्ट्ये</h2>
+      <ul>
+        <li>Thick, waxy, heart-shaped leaves; many cultivars like Golden, Marble Queen, Neon.</li>
+        <li>Aerial roots help the vine climb on moss poles or walls.</li>
+        <li>Tolerates a wide range of light; variegation shows best in bright, indirect light.</li>
+        <li>Low water demand; stores moisture in stems and leaves.</li>
+      </ul>
+      <hr>
+      <ul>
+        <li>जाड, चमकदार हृदयाकृती पाने; गोल्डन, मार्बल क्वीन, निऑन असे अनेक प्रकार.</li>
+        <li>हवाई मुळे असल्याने वेल काठी/भिंतीवर चढते.</li>
+        <li>कमी ते मध्यम प्रकाशातही वाढते; तेज पण अप्रत्यक्ष प्रकाशात रंग उठून दिसतो.</li>
+        <li>कमी पाण्यात भागते; खोड/पानांत ओलावा साठवते.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Care & Propagation / निगा व वाढ</h2>
+      <div class="tips">
+        <div class="tip-card">
+          <strong>Light / प्रकाश:</strong>
+          Bright, indirect light is ideal. Avoid harsh midday sun.  
+          तेज पण अप्रत्यक्ष प्रकाश योग्य; थेट कडक ऊन टाळा.
+        </div>
+        <div class="tip-card">
+          <strong>Water / पाणी:</strong>
+          Water when top 2–3 cm soil is dry. Overwatering causes yellow leaves.  
+          वरची माती कोरडी वाटल्यावरच पाणी द्या; जास्त पाण्याने पाने पिवळी पडतात.
+        </div>
+        <div class="tip-card">
+          <strong>Soil / माती:</strong>
+          Well-draining mix (garden soil + cocopeat + perlite).  
+          पाणी न साचणारी माती (माती + कोकोपीट + पर्लाइट).
+        </div>
+        <div class="tip-card">
+          <strong>Humidity / आर्द्रता:</strong>
+          Average home humidity is fine; occasional misting helps.  
+          घरातील सामान्य आर्द्रता पुरेशी; अधूनमधून स्प्रे करा.
+        </div>
+        <div class="tip-card">
+          <strong>Fertilizer / खत:</strong>
+          Mild liquid feed monthly in growing season.  
+          वाढीच्या काळात महिन्यातून एकदा हलके द्रवरूप खत.
+        </div>
+        <div class="tip-card">
+          <strong>Propagation / कलम:</strong>
+          Stem cuttings in water or soil; keep 1–2 nodes below the medium.  
+          पाण्यात/मातीत खोडाची कलमे; १–२ नोड्स माध्यमाखाली ठेवा.
+        </div>
+        <div class="tip-card">
+          <strong>Common Issues / समस्या:</strong>
+          Leggy growth = low light; brown tips = low humidity or overfertilizing.  
+          लांबलचक पातळ वाढ = कमी प्रकाश; टोकं तपकिरी = कमी आर्द्रता/जास्त खत.
+        </div>
+        <div class="tip-card">
+          <strong>Pets / पाळीव प्राणी:</strong>
+          Mildly toxic if ingested; keep out of reach.  
+          खाल्ल्यास सौम्य विषारी; दूर ठेवा.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Uses & Importance / उपयोग आणि महत्त्व</h2>
+      <p>
+        Popular as an indoor air-purifying plant and for décor in homes, offices, and classrooms. In Indian homes it’s also culturally associated with good luck and prosperity when grown healthy and lush. Easy maintenance makes it ideal for beginners.
+      </p>
+      <hr>
+      <p>
+        घर, ऑफिस व शाळांमध्ये सजावटीसाठी व हवा शुद्ध करण्यासाठी लोकप्रिय. भारतीय
+        घरांमध्ये समृद्धी/शुभ चिन्ह मानले जाते (झाड ताजेतवाने ठेवणे महत्त्वाचे).
+        कमी देखभाल लागल्याने नवशिक्यांसाठी उत्तम पर्याय.
+      </p>
+    </section>
+
+    <section>
+      <h2>Photo Gallery / छायाचित्रे</h2>
+      <div class="gallery">
+        <img src="https://i.pinimg.com/736x/ef/ad/13/efad1345df36c2c5edaa0b07c31f9670.jpg" alt="Money Plant leaf close-up" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/20/30/b7/2030b7e316ed342d3041ca918829fb18.jpg" alt="Pothos growing indoors" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/2c/aa/1d/2caa1d9087aa0c8eaab17386750a752b.jpg" alt="Variegated money plant" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/75/b8/52/75b852e65733970913cd74c5da5fd42f.jpg" alt="Hanging pothos basket" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // section reveal on scroll
+    const sections = document.querySelectorAll('section');
+    function checkSlide() {
+      const triggerBottom = window.innerHeight * 0.88;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) section.classList.add('slide-in-left');
+      });
+    }
+    window.addEventListener('scroll', checkSlide);
+    window.addEventListener('load', checkSlide);
+
+    // auto image slider
+    let currentSlide = 1;
+    const totalSlides = 4;
+    const slideInterval = 3000;
+    function autoSlide() {
+      setInterval(() => {
+        currentSlide = (currentSlide % totalSlides) + 1;
+        const radio = document.getElementById(`radio${currentSlide}`);
+        if (radio) radio.checked = true;
+      }, slideInterval);
+    }
+    window.addEventListener('load', autoSlide);
+  </script>
+</body>
+</html>
